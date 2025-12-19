@@ -10,6 +10,7 @@ export const iconMap: { [key: string]: string } = {
   briefcase: "💼",
   gift: "🎁",
   "trending-up": "📈",
+  car: "🚗",
 };
 
 export function getIcon(iconName: string | null): string {
@@ -25,6 +26,7 @@ export function getIcon(iconName: string | null): string {
     "briefcase",
     "gift",
     "trending-up",
+    "car"
   ];
-  return validIcons.includes(iconName) ? iconMap[iconName] || "📁" : "📁";
+  return validIcons.includes(iconName) ? iconMap[iconName] || "📁" : iconName;
 }
